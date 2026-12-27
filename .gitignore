@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+build/
+dist/
+installer/stage/
+installer/build/
+installer/test/
+
+# Local test harness (contains machine-specific VM scripts and test credentials)
+scripts/vm/
+
+# Python
+__pycache__/
+*.pyc
+*.spec
+
+# IDE / OS
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
