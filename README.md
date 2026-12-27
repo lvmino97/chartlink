@@ -27,7 +27,7 @@ ChartLink does not patch game binaries. It is a BepInEx plugin and can be remove
 
 ### Option A — one-click installer (recommended)
 
-Run **`dist\ChartLinkSetup-1.0.0.exe`** (about 33 MB).
+Download **`ChartLinkSetup-1.0.0.exe`** from [GitHub Releases](https://github.com/lvmino97/chartlink/releases/latest) (about 33 MB).
 
 1. The wizard auto-detects Clone Hero (portable, Steam libraries, registry installs, and common folders). If it cannot find the game, browse to the folder that contains `Clone Hero.exe`.
 2. It checks that the selected folder is the **IL2CPP** Clone Hero v1.1 build. The installer refuses Mono/v1.0 installs and warns if the detected version is not v1.1.x.
@@ -55,7 +55,7 @@ Requirements: Clone Hero v1.1 (IL2CPP), BepInEx 6 bleeding-edge IL2CPP x64, and 
    - `ChartLink.Core.dll`
 3. Start Clone Hero and press **F7** in the main menu.
 
-The plugin-only release zip (`dist\ChartLink-1.0.0.zip`) contains the plugin and relay scripts without the BepInEx runtime:
+The plugin-only release zip (`ChartLink-1.0.0.zip` from [Releases](https://github.com/lvmino97/chartlink/releases/latest)) contains the plugin and relay scripts without the BepInEx runtime:
 
 ```
 BepInEx/plugins/ChartLink/ChartLink.dll
